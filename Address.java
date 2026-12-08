@@ -12,5 +12,6 @@ public class Address {
 		this.state = state;
 		this.country = country;
 	}
+	system.out.println("ok");
 
 }
